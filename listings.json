@@ -1,5 +1,29 @@
 [
   {
+    "site": "Reddit",
+    "title": "(Refresh) Software Engineer, Ads\n\t\t\t\t\t\t\t\tRemote - Ontario, Canada",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/6512458",
+    "date": "2026-12-19"
+  },
+  {
+    "site": "Reddit",
+    "title": "(Refresh) Software Engineer, Ads\n\t\t\t\t\t\t\t\tRemote - United States",
+    "url": "https://job-boards.greenhouse.io/reddit/jobs/6469397",
+    "date": "2026-12-19"
+  },
+  {
+    "site": "Block",
+    "title": "Software Engineer, Cloud Infrastructure — Platform Foundations\nRemote\nBay Area, CA, US",
+    "url": "https://block.xyz/careers/jobs/5514415008",
+    "date": "2026-12-19"
+  },
+  {
+    "site": "Block",
+    "title": "Software Engineer, Cloud Infrastructure — Platform Foundations\nRemote\nNew York, NY, US",
+    "url": "https://block.xyz/careers/jobs/5516018008",
+    "date": "2026-12-19"
+  },
+  {
     "site": "Google Early",
     "title": "Ads Solutions Engineer, gTech Agency and Partner Engineering",
     "url": "https://www.google.com/about/careers/applications/jobs/results/101995583366931142-ads-solutions-engineer-gtech-agency-and-partner-engineering?location=United%20States&location=Canada&q=software&sort_by=date&target_level=EARLY#!t=jo&jid=127025001&",
@@ -5338,29 +5362,5 @@
     "title": "Ads Solutions Engineer, gTech Agency and Partner Engineering",
     "url": "https://www.google.com/about/careers/applications/jobs/results/123026788648395462-ads-solutions-engineer-gtech-agency-and-partner-engineering?location=United%20States&location=Canada&q=software&sort_by=date&target_level=EARLY#!t=jo&jid=127025001&",
     "date": "2026-09-21"
-  },
-  {
-    "site": "Reddit",
-    "title": "Software Engineer, Ads\n\t\t\t\t\t\t\t\tRemote - Ontario, Canada",
-    "url": "https://job-boards.greenhouse.io/reddit/jobs/6512458",
-    "date": "2026-09-19"
-  },
-  {
-    "site": "Reddit",
-    "title": "Software Engineer, Ads\n\t\t\t\t\t\t\t\tRemote - United States",
-    "url": "https://job-boards.greenhouse.io/reddit/jobs/6469397",
-    "date": "2026-09-19"
-  },
-  {
-    "site": "Reddit",
-    "title": "Software Engineer, Ingestion Platform\n\t\t\t\t\t\t\t\tRemote - United States",
-    "url": "https://job-boards.greenhouse.io/reddit/jobs/8214910",
-    "date": "2026-09-19"
-  },
-  {
-    "site": "Block",
-    "title": "Software Engineer\nRemote\nBay Area, CA, US",
-    "url": "https://block.xyz/careers/jobs/5426213008",
-    "date": "2026-09-19"
   }
 ]
