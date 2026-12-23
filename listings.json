@@ -1,5 +1,23 @@
 [
   {
+    "site": "Nvidia",
+    "title": "Software Engineer, Full Stack - New College Grad 2027\nJR2031572\nUS, CA, Santa Clara",
+    "url": "https://nvidia.eightfold.ai/careers/job/893399525317",
+    "date": "2026-12-23"
+  },
+  {
+    "site": "Nvidia",
+    "title": "(Refresh) RTL Power Optimization Engineer – New College Grad 2026\nJR2021841\nUS, CA, Santa Clara",
+    "url": "https://nvidia.eightfold.ai/careers/job/893396498365",
+    "date": "2026-12-23"
+  },
+  {
+    "site": "Waymo",
+    "title": "(Refresh) 2027 Summer Intern, PhD, Data Science",
+    "url": "https://careers.withwaymo.com/jobs/2027-summer-intern-phd-data-science-mountain-view-california-united-states-san-francisco",
+    "date": "2026-12-23"
+  },
+  {
     "site": "Waymo",
     "title": "2027 Summer Intern, MS/PhD, Machine Learning Intern",
     "url": "https://careers.withwaymo.com/jobs/2027-summer-intern-ms-phd-machine-learning-intern-mountain-view-california-united-states",
@@ -5260,71 +5278,5 @@
     "title": "Data Engineer Intern (2027)",
     "url": "https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004",
     "date": "2026-09-24"
-  },
-  {
-    "site": "Google Early",
-    "title": "Security Engineer, Detection",
-    "url": "https://www.google.com/about/careers/applications/jobs/results/108836916245209798-security-engineer-detection?location=United%20States&location=Canada&q=software&sort_by=date&target_level=EARLY#!t=jo&jid=127025001&",
-    "date": "2026-09-23"
-  },
-  {
-    "site": "Waymo",
-    "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer - Simulator Realism Evaluation",
-    "url": "https://careers.withwaymo.com/jobs/2027-summer-intern-ms-phd-machine-learning-engineer-simulator-realism-evaluation-san-francisco-california-united-states",
-    "date": "2026-09-23"
-  },
-  {
-    "site": "Figma",
-    "title": "Early Career, Product Designer (2027)",
-    "url": "https://boards.greenhouse.io/figma/jobs/6180053004?gh_jid=6180053004",
-    "date": "2026-09-23"
-  },
-  {
-    "site": "Apple",
-    "title": "Software Engineer - Customer Feedback",
-    "url": "https://jobs.apple.com/en-ca/details/200673955-3543/software-engineer-customer-feedback?team=SFTWR",
-    "date": "2026-09-23"
-  },
-  {
-    "site": "Apple",
-    "title": "Compute Runtime Software Engineer",
-    "url": "https://jobs.apple.com/en-ca/details/200673894-3337/compute-runtime-software-engineer?team=SFTWR",
-    "date": "2026-09-23"
-  },
-  {
-    "site": "Nvidia",
-    "title": "ASIC Physical Design and Timing Engineer - New College Grad 2026\nJR2013177\nUS, CA, Santa Clara",
-    "url": "https://nvidia.eightfold.ai/careers/job/893393381575",
-    "date": "2026-09-23"
-  },
-  {
-    "site": "Nvidia",
-    "title": "RTL Power Optimization Engineer – New College Grad 2026\nJR2021841\nUS, CA, Santa Clara",
-    "url": "https://nvidia.eightfold.ai/careers/job/893396498365",
-    "date": "2026-09-23"
-  },
-  {
-    "site": "Nvidia",
-    "title": "ASIC Design Engineer - New College Grad 2026\nJR2021534\nUS, CA, Santa Clara",
-    "url": "https://nvidia.eightfold.ai/careers/job/893396422269",
-    "date": "2026-09-23"
-  },
-  {
-    "site": "Waymo",
-    "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
-    "url": "https://careers.withwaymo.com/jobs/2027-summer-intern-ms-phd-machine-learning-engineer-san-francisco-california-united-states",
-    "date": "2026-09-23"
-  },
-  {
-    "site": "Waymo",
-    "title": "2027 Summer Intern, PhD, Data Science",
-    "url": "https://careers.withwaymo.com/jobs/2027-summer-intern-phd-data-science-mountain-view-california-united-states-san-francisco",
-    "date": "2026-09-23"
-  },
-  {
-    "site": "OpenAI",
-    "title": "Fullstack Software Engineer, Child Safety Tools & Systems\nIntelligence & Investigations\n2 locations",
-    "url": "https://openai.com/careers/fullstack-software-engineer-child-safety-tools-and-systems-san-francisco/",
-    "date": "2026-09-23"
   }
 ]
